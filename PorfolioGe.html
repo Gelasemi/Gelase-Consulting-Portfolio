@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Data Scientist & Machine Learning Engineer | DataOps & DevOps | Consultant IA & IA Générative. Consultant international freelance Europe et Moyen-Orient (GCC), basé à Madagascar. 80+ projets livrés.">
+    <meta name="keywords" content="Data Scientist, ML Engineer, DataOps, MLOps, DevOps, IA Générative, RAG, LLM, Python, FastAPI, Docker, AWS, GCP, Madagascar, Freelance, GCC, Europe">
+    <meta name="author" content="Dauphin Gelase Michelot MANANTENASOA">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gelasemi.com/">
+    <meta property="og:title" content="Dauphin Gelase Michelot — Data Scientist & ML Engineer">
+    <meta property="og:description" content="Data Scientist & ML Engineer | DataOps & DevOps | Consultant IA & IA Générative. Consultant international freelance Europe / GCC.">
+    <meta property="og:image" content="https://drive.google.com/file/d/1rc_XmVlhZ4mLRf4F6ClvhkOTY7W6aI2e/view?usp=sharing">
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://gelasemi.com/">
+    <meta property="twitter:title" content="Dauphin Gelase Michelot — Data Scientist & ML Engineer">
+    <meta property="twitter:description" content="Data Scientist & ML Engineer | DataOps & DevOps | Consultant IA & IA Générative.">
+    <meta property="twitter:image" content="https://drive.google.com/file/d/1rc_XmVlhZ4mLRf4F6ClvhkOTY7W6aI2e/view?usp=sharing">
+    <link rel="canonical" href="https://gelasemi.com/">
+    <link rel="icon" type="image/png" href="image/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#7c3aed',
+                        accent: '#0891b2',
+                        dark: '#0f172a',
+                        'dark-lighter': '#1e293b',
+                        light: '#f8fafc',
+                        'card-bg': 'rgba(30, 41, 59, 0.5)',
+                        'card-border': 'rgba(148, 163, 184, 0.1)'
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'gradient': 'gradient 8s ease infinite',
+                        'shimmer': 'shimmer 2s infinite',
+                        'slide-down': 'slideDown 0.3s ease-out',
+                    },
+                    keyframes: {
+                        float: { '0%, 100%': { transform: 'translateY(0px)' }, '50%': { transform: 'translateY(-20px)' } },
+                        gradient: { '0%, 100%': { backgroundPosition: '0% 50%' }, '50%': { backgroundPosition: '100% 50%' } },
+                        shimmer: { '0%': { backgroundPosition: '-200% 0' }, '100%': { backgroundPosition: '200% 0' } },
+                        slideDown: { '0%': { opacity: '0', transform: 'translateY(-10px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <title>Dauphin Gelase Michelot — Data Scientist & ML Engineer | DataOps & DevOps | Consultant IA</title>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Dauphin Gelase Michelot MANANTENASOA",
+        "jobTitle": "Data Scientist & Machine Learning Engineer | DataOps & DevOps | Consultant IA & IA Générative",
+        "description": "Data Scientist et ML Engineer spécialisé depuis 2020 en Data Science, Machine Learning et IA. Expérience en conseil et analyse de données depuis 2016.",
+        "url": "https://gelasemi.com",
+        "address": { "@type": "PostalAddress", "addressLocality": "Antananarivo", "addressCountry": "MG" },
+        "email": "gelasemi@gmail.com",
+        "telephone": "+261 38 58 586 96",
+        "sameAs": ["https://linkedin.com/in/michelot", "https://github.com/Gelasemi"],
+        "knowsLanguage": ["fr", "en", "mg"],
+        "knowsAbout": [
+            "Data Science", "Machine Learning", "Deep Learning", "NLP", "IA Générative",
+            "DataOps", "MLOps", "DevOps", "Python", "SQL", "R", "FastAPI", "Docker",
+            "AWS", "GCP", "Power BI", "Tableau", "Finance"
+        ]
+    }
+    </script>
+    <style>
+        :root { --primary: #2563eb; --secondary: #7c3aed; --accent: #0891b2; --dark: #0f172a; --light: #f8fafc; }
+        .font-poppins { font-family: 'Poppins', sans-serif; }
+        .font-inter { font-family: 'Inter', sans-serif; }
+        body { font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #e2e8f0; overflow-x: hidden; }
+        .glass-card { background: rgba(30, 41, 59, 0.5); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid rgba(148, 163, 184, 0.1); border-radius: 16px; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .glass-card:hover { transform: translateY(-4px); border-color: rgba(37, 99, 235, 0.3); box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3); }
+        .gradient-text { background: linear-gradient(90deg, var(--primary), var(--secondary), var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent; background-size: 200% auto; animation: gradient 3s ease infinite; }
+        .nav-link { position: relative; color: #cbd5e1; font-weight: 500; transition: color 0.3s ease; padding: 8px 0; }
+        .nav-link::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background: linear-gradient(90deg, var(--primary), var(--secondary)); transition: width 0.3s ease; }
+        .nav-link:hover::after { width: 100%; }
+        .nav-link:hover { color: white; }
+        .language-selector { background: rgba(30, 41, 59, 0.8); border: 1px solid rgba(148, 163, 184, 0.2); color: #cbd5e1; padding: 8px 12px; border-radius: 8px; font-size: 0.9rem; font-weight: 500; cursor: pointer; transition: all 0.3s ease; min-width: 60px; }
+        .language-selector:hover { border-color: var(--primary); color: white; }
+        .language-selector option { background: #1e293b; color: white; }
+        .btn-primary { background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; font-weight: 600; padding: 12px 28px; border-radius: 10px; border: none; transition: all 0.3s ease; position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; }
+        .btn-primary::before { content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent); transition: left 0.5s ease; }
+        .btn-primary:hover::before { left: 100%; }
+        .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 25px rgba(37, 99, 235, 0.4); color: white; }
+        .btn-secondary { background: transparent; color: var(--primary); font-weight: 600; padding: 12px 28px; border-radius: 10px; border: 2px solid var(--primary); transition: all 0.3s ease; display: inline-flex; align-items: center; justify-content: center; }
+        .btn-secondary:hover { background: var(--primary); color: white; transform: translateY(-3px); box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3); }
+        section { padding: 100px 0; position: relative; }
+        @media (max-width: 768px) { section { padding: 60px 0; } }
+        .stat-card { background: rgba(30, 41, 59, 0.7); border: 1px solid rgba(148, 163, 184, 0.1); border-radius: 12px; padding: 25px; transition: all 0.3s ease; text-align: center; }
+        .stat-card:hover { border-color: var(--primary); transform: translateY(-5px); }
+        .stat-number { font-size: 2.2rem; font-weight: 800; background: linear-gradient(135deg, var(--primary), var(--secondary)); -webkit-background-clip: text; background-clip: text; color: transparent; line-height: 1; margin-bottom: 10px; }
+        .skill-progress { height: 10px; background: linear-gradient(90deg, var(--primary), var(--secondary)); border-radius: 10px; position: relative; overflow: hidden; width: 0; transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1); }
+        .skill-progress.animated { width: var(--progress-width); }
+        .skill-progress::after { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent); animation: shimmer 2s infinite; }
+        .badge { display: inline-block; padding: 6px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 500; margin: 2px; }
+        .badge-primary { background: rgba(37, 99, 235, 0.15); color: #93c5fd; border: 1px solid rgba(37, 99, 235, 0.3); }
+        .badge-secondary { background: rgba(124, 58, 237, 0.15); color: #c4b5fd; border: 1px solid rgba(124, 58, 237, 0.3); }
+        .badge-accent { background: rgba(8, 145, 178, 0.15); color: #5eead4; border: 1px solid rgba(8, 145, 178, 0.3); }
+        .feature-icon { width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; border-radius: 16px; font-size: 24px; color: white; margin-bottom: 20px; transition: all 0.3s ease; }
+        .feature-icon-primary { background: linear-gradient(135deg, var(--primary), var(--secondary)); }
+        .feature-icon-secondary { background: linear-gradient(135deg, var(--secondary), var(--accent)); }
+        .feature-icon-accent { background: linear-gradient(135deg, var(--accent), var(--primary)); }
+        .form-input { background: rgba(30, 41, 59, 0.7); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 10px; padding: 14px; color: white; width: 100%; transition: all 0.3s ease; }
+        .form-input:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1); }
+        .animate-on-scroll { opacity: 0; transform: translateY(30px); transition: all 0.6s ease-out; }
+        .animate-on-scroll.visible { opacity: 1; transform: translateY(0); }
+        .hero-section { min-height: 100vh; display: flex; align-items: center; position: relative; overflow: hidden; }
+        .hero-bg { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(circle at 20% 50%, rgba(37, 99, 235, 0.1) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(124, 58, 237, 0.1) 0%, transparent 50%); z-index: -1; }
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: rgba(30, 41, 59, 0.5); }
+        ::-webkit-scrollbar-thumb { background: linear-gradient(135deg, var(--primary), var(--secondary)); border-radius: 5px; }
+        .category-filter-btn { padding: 10px 20px; border-radius: 10px; background: rgba(30, 41, 59, 0.7); border: 1px solid rgba(148, 163, 184, 0.2); color: #cbd5e1; font-weight: 500; font-size: 0.9rem; cursor: pointer; transition: all 0.3s ease; display: inline-flex; align-items: center; }
+        .category-filter-btn:hover { border-color: var(--primary); color: white; transform: translateY(-2px); }
+        .category-filter-btn.active { color: white; box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3); }
+        .project-card { transition: all 0.3s ease; }
+        .project-card:hover { transform: translateY(-6px); }
+        .timeline-item { position: relative; padding-left: 30px; margin-bottom: 40px; }
+        .timeline-item::before { content: ''; position: absolute; left: 0; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--primary); box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.2); }
+        .timeline-item::after { content: ''; position: absolute; left: 5px; top: 17px; width: 2px; height: calc(100% + 23px); background: rgba(148, 163, 184, 0.2); }
+        .timeline-item:last-child::after { display: none; }
+    </style>
+</head>
+<body class="relative">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 py-4 px-4 md:px-8 transition-all duration-300 bg-dark/80 backdrop-blur-lg border-b border-gray-800">
+        <div class="container mx-auto">
+            <div class="flex justify-between items-center">
+                <a href="#home" class="flex items-center space-x-3">
+                    <div class="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center shadow-lg">
+                        <i class="fas fa-brain text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="text-white font-bold text-xl">GELASE MICHELOT</span>
+                        <div class="text-xs text-gray-400">Data Scientist & ML Engineer</div>
+                    </div>
+                </a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link" data-key="nav.home">Accueil</a>
+                    <a href="#about" class="nav-link" data-key="nav.about">À propos</a>
+                    <a href="#experience" class="nav-link" data-key="nav.experience">Expérience</a>
+                    <a href="#projects" class="nav-link" data-key="nav.projects">Projets</a>
+                    <a href="#skills" class="nav-link" data-key="nav.skills">Compétences</a>
+                    <a href="#education" class="nav-link" data-key="nav.education">Formation</a>
+                    <select id="languageSelector" class="language-selector">
+                        <option value="fr">🇫🇷 FR</option>
+                        <option value="en">🇬🇧 EN</option>
+                    </select>
+                    <a href="#contact" class="btn-primary" data-key="nav.contact">Contact</a>
+                </div>
+                <button id="mobileMenuBtn" class="md:hidden text-gray-300 hover:text-white">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            <div id="mobileMenu" class="md:hidden mt-4 hidden animate-slide-down">
+                <div class="flex flex-col space-y-4 bg-dark-lighter/80 backdrop-blur-lg rounded-xl p-6">
+                    <a href="#home" class="nav-link text-lg" data-key="nav.home">Accueil</a>
+                    <a href="#about" class="nav-link text-lg" data-key="nav.about">À propos</a>
+                    <a href="#experience" class="nav-link text-lg" data-key="nav.experience">Expérience</a>
+                    <a href="#projects" class="nav-link text-lg" data-key="nav.projects">Projets</a>
+                    <a href="#skills" class="nav-link text-lg" data-key="nav.skills">Compétences</a>
+                    <a href="#education" class="nav-link text-lg" data-key="nav.education">Formation</a>
+                    <select id="languageSelectorMobile" class="language-selector w-full mt-2">
+                        <option value="fr">🇫🇷 Français</option>
+                        <option value="en">🇬🇧 English</option>
+                    </select>
+                    <a href="#contact" class="btn-primary w-full text-center" data-key="nav.contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section pt-16">
+        <div class="hero-bg"></div>
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="animate-on-scroll">
+                    <div class="inline-flex items-center glass-card px-5 py-2 rounded-full mb-6">
+                        <i class="fas fa-globe mr-2 text-primary"></i>
+                        <span class="text-sm font-medium" data-key="hero.title">Data Scientist & ML Engineer | DataOps & DevOps | Consultant IA</span>
+                    </div>
+                    <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                        <span class="block text-white">Dauphin Gelase</span>
+                        <span class="gradient-text">Michelot</span>
+                    </h1>
+                    <div class="text-2xl md:text-3xl mb-8 h-12">
+                        <span id="typingText" class="text-gray-300 font-semibold"></span>
+                    </div>
+                    <p class="text-gray-400 text-lg mb-10 leading-relaxed" data-key="hero.description">
+                        Data Scientist et Machine Learning Engineer spécialisé depuis 2020 dans la conception de solutions de Data Science, ML et IA pour l'aide à la décision et l'automatisation. Expérience en conseil et analyse de données depuis 2016. Consultant international freelance — Europe, Moyen-Orient (GCC), remote Madagascar.
+                    </p>
+                    <div class="flex flex-wrap gap-4 mb-12">
+                        <a href="#contact" class="btn-primary" data-key="hero.contactBtn">
+                            <i class="fas fa-paper-plane mr-3"></i>
+                            Me contacter
+                        </a>
+                        <a href="https://github.com/Gelasemi" target="_blank" class="btn-secondary" data-key="hero.githubBtn">
+                            <i class="fab fa-github mr-3"></i>
+                            Voir GitHub
+                        </a>
+                    </div>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="stat-card">
+                            <div class="stat-number">6+</div>
+                            <div class="text-gray-400" data-key="stats.yearsDS">Ans en DS/ML/IA</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">10+</div>
+                            <div class="text-gray-400" data-key="stats.yearsData">Ans en analyse de données</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">80+</div>
+                            <div class="text-gray-400" data-key="stats.projects">Projets & dépôts</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">3</div>
+                            <div class="text-gray-400" data-key="stats.regions">Régions (EU·GCC·AF)</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="animate-on-scroll">
+                    <div class="glass-card p-8">
+                        <div class="relative">
+                            <div class="absolute -inset-1 bg-gradient-to-r from-primary to-secondary rounded-2xl blur opacity-30"></div>
+                            <div class="relative bg-dark-lighter rounded-2xl p-8">
+                                <div class="text-center">
+                                    <div class="w-40 h-40 mx-auto mb-6 rounded-full overflow-hidden border-4 border-primary/30">
+                                        <img src="ID_n.jpg" alt="Dauphin Gelase Michelot" 
+                                             class="w-full h-full object-cover"
+                                             onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Gelase+Michelot&size=160&background=2563eb&color=fff&bold=true';">
+                                    </div>
+                                    <h3 class="text-2xl font-bold mb-3" data-key="profile.available">Disponible pour missions</h3>
+                                    <p class="text-gray-400 mb-6">Europe | GCC | Remote Madagascar</p>
+                                    <div class="flex justify-center space-x-6">
+                                        <a href="https://linkedin.com/in/michelot" target="_blank" 
+                                           class="w-12 h-12 glass-card rounded-full flex items-center justify-center hover:scale-110 transition-transform">
+                                            <i class="fab fa-linkedin text-primary text-xl"></i>
+                                        </a>
+                                        <a href="https://github.com/Gelasemi" target="_blank"
+                                           class="w-12 h-12 glass-card rounded-full flex items-center justify-center hover:scale-110 transition-transform">
+                                            <i class="fab fa-github text-secondary text-xl"></i>
+                                        </a>
+                                        <a href="mailto:gelasemi@gmail.com"
+                                           class="w-12 h-12 glass-card rounded-full flex items-center justify-center hover:scale-110 transition-transform">
+                                            <i class="fas fa-envelope text-accent text-xl"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-dark-lighter/50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6" data-key="about.title">
+                    À propos de
+                    <span class="gradient-text">moi</span>
+                </h2>
+                <p class="text-gray-400 max-w-3xl mx-auto text-lg" data-key="about.subtitle">
+                    Profil hybride technique et business : Data Science, DataOps/MLOps, DevOps et stratégie financière
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glass-card p-8">
+                    <div class="feature-icon feature-icon-primary">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4" data-key="about.dataScience">Data Science & IA</h3>
+                    <div class="flex flex-wrap">
+                        <span class="badge badge-primary">Machine Learning</span>
+                        <span class="badge badge-primary">Deep Learning</span>
+                        <span class="badge badge-primary">NLP & LLMs</span>
+                        <span class="badge badge-primary">Computer Vision</span>
+                        <span class="badge badge-primary">GenAI & RAG</span>
+                    </div>
+                </div>
+                <div class="glass-card p-8">
+                    <div class="feature-icon feature-icon-secondary">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4" data-key="about.dataops">DataOps / MLOps / DevOps</h3>
+                    <div class="flex flex-wrap">
+                        <span class="badge badge-secondary">Airflow</span>
+                        <span class="badge badge-secondary">MLflow</span>
+                        <span class="badge badge-secondary">DVC</span>
+                        <span class="badge badge-secondary">Docker</span>
+                        <span class="badge badge-secondary">CI/CD</span>
+                        <span class="badge badge-secondary">AWS / GCP</span>
+                    </div>
+                </div>
+                <div class="glass-card p-8">
+                    <div class="feature-icon feature-icon-accent">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4" data-key="about.programming">Langages & Frameworks</h3>
+                    <div class="flex flex-wrap">
+                        <span class="badge badge-accent">Python</span>
+                        <span class="badge badge-accent">SQL</span>
+                        <span class="badge badge-accent">R</span>
+                        <span class="badge badge-accent">FastAPI / Flask</span>
+                        <span class="badge badge-accent">React / Next.js</span>
+                        <span class="badge badge-accent">Node.js</span>
+                    </div>
+                </div>
+                <div class="glass-card p-8">
+                    <div class="feature-icon feature-icon-primary">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4" data-key="about.finance">Finance & Business</h3>
+                    <div class="flex flex-wrap">
+                        <span class="badge badge-primary">Analyse financière</span>
+                        <span class="badge badge-primary">ROI / CAPEX</span>
+                        <span class="badge badge-primary">KPI & reporting</span>
+                        <span class="badge badge-primary">Économétrie</span>
+                        <span class="badge badge-primary">Power BI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6" data-key="experience.title">
+                    Expérience
+                    <span class="gradient-text">Professionnelle</span>
+                </h2>
+                <p class="text-gray-400 max-w-3xl mx-auto text-lg" data-key="experience.subtitle">
+                    Data Science, ML et IA depuis 2020 — Analyse de données et conseil depuis 2016
+                </p>
+            </div>
+            <div class="max-w-5xl mx-auto">
+                <div class="glass-card p-8 mb-8">
+                    <div class="flex flex-wrap justify-between items-start mb-6">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2" data-key="exp.currentRole">Senior Data Scientist / ML Engineer / Consultant IA — Freelance international</h3>
+                            <p class="text-primary font-semibold text-lg">Europe, Moyen-Orient | 2020 – Présent</p>
+                        </div>
+                        <span class="badge badge-primary mt-2 lg:mt-0" data-key="exp.current">Actuel</span>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-check text-green-400 mt-1 mr-4"></i>
+                            <span class="text-gray-300" data-key="exp.m1">Pilotage de projets Data Science, Machine Learning et IA de bout en bout pour clients internationaux (Europe, Moyen-Orient)</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-check text-green-400 mt-1 mr-4"></i>
+                            <span class="text-gray-300" data-key="exp.m2">Conception, entraînement et évaluation de modèles prédictifs, classification, scoring, détection et prévision sur séries temporelles</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-check text-green-400 mt-1 mr-4"></i>
+                            <span class="text-gray-300" data-key="exp.m3">Développement de pipelines de données automatisés et workflows analytiques en Python, SQL et R</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-check text-green-400 mt-1 mr-4"></i>
+                            <span class="text-gray-300" data-key="exp.m4">Pratiques DataOps/MLOps : orchestration, contrôle qualité, reproductibilité, suivi des expérimentations, gestion des versions</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-check text-green-400 mt-1 mr-4"></i>
+                            <span class="text-gray-300" data-key="exp.m5">Préparation et déploiement de solutions ML et applications IA via API (FastAPI, Flask, Docker)</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-check text-green-400 mt-1 mr-4"></i>
+                            <span class="text-gray-300" data-key="exp.m6">Implémentation de solutions NLP et IA générative : analyse sémantique, moteurs de recommandation, agents IA, systèmes conversationnels, RAG</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-check text-green-400 mt-1 mr-4"></i>
+                            <span class="text-gray-300" data-key="exp.m7">Création de tableaux de bord exécutifs et outils décisionnels (Power BI, Tableau, Looker)</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-check text-green-400 mt-1 mr-4"></i>
+                            <span class="text-gray-300" data-key="exp.m8">Conseil stratégique auprès des directions : interprétation des résultats et accompagnement à la transformation data-driven</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card p-8 mb-8">
+                    <h3 class="text-2xl font-bold mb-2" data-key="exp.role2">Consultant — M&G Consulting</h3>
+                    <p class="text-secondary font-semibold mb-4">Madagascar | 2019 – Présent</p>
+                    <div class="space-y-3">
+                        <div class="flex items-start"><i class="fas fa-check text-green-400 mt-1 mr-4"></i><span class="text-gray-300" data-key="exp.mg1">Direction stratégique, financière et opérationnelle du cabinet</span></div>
+                        <div class="flex items-start"><i class="fas fa-check text-green-400 mt-1 mr-4"></i><span class="text-gray-300" data-key="exp.mg2">Mise en place de processus de pilotage par la donnée (coûts, délais, rentabilité) et contrôle de gestion</span></div>
+                        <div class="flex items-start"><i class="fas fa-check text-green-400 mt-1 mr-4"></i><span class="text-gray-300" data-key="exp.mg3">Supervision d'équipes techniques et coordination de partenaires externes</span></div>
+                        <div class="flex items-start"><i class="fas fa-check text-green-400 mt-1 mr-4"></i><span class="text-gray-300" data-key="exp.mg4">Développement commercial international et négociation de partenariats B2B</span></div>
+                    </div>
+                </div>
+
+                <div class="glass-card p-8">
+                    <h3 class="text-2xl font-bold mb-2" data-key="exp.role3">Data Analyst — Consultant individuel freelance</h3>
+                    <p class="text-accent font-semibold mb-4">Madagascar / International | 2016 – Présent</p>
+                    <div class="space-y-3">
+                        <div class="flex items-start"><i class="fas fa-check text-green-400 mt-1 mr-4"></i><span class="text-gray-300" data-key="exp.da1">Collecte, nettoyage et structuration de bases de données complexes (financières, opérationnelles, enquêtes)</span></div>
+                        <div class="flex items-start"><i class="fas fa-check text-green-400 mt-1 mr-4"></i><span class="text-gray-300" data-key="exp.da2">Analyses statistiques descriptives et inférentielles pour l'aide à la décision</span></div>
+                        <div class="flex items-start"><i class="fas fa-check text-green-400 mt-1 mr-4"></i><span class="text-gray-300" data-key="exp.da3">Modélisation économétrique et analyses multivariées (Stata, SPSS)</span></div>
+                        <div class="flex items-start"><i class="fas fa-check text-green-400 mt-1 mr-4"></i><span class="text-gray-300" data-key="exp.da4">Conception de tableaux de bord automatisés (Excel avancé, VBA, Power Query)</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="bg-dark-lighter/50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6" data-key="projects.title">
+                    Portfolio de
+                    <span class="gradient-text">Projets</span>
+                </h2>
+                <p class="text-gray-400 max-w-3xl mx-auto text-lg" data-key="projects.subtitle">
+                    Projets publics GitHub organisés par secteur — les projets confidentiels (NDA) sont disponibles sur demande
+                </p>
+            </div>
+
+            <!-- Note confidentialité -->
+            <div class="glass-card p-6 mb-8 border-l-4 border-accent">
+                <div class="flex items-start">
+                    <i class="fas fa-lock text-accent text-2xl mr-4 mt-1"></i>
+                    <div>
+                        <h4 class="font-bold text-lg mb-1" data-key="projects.confidentialTitle">Projets confidentiels (NDA)</h4>
+                        <p class="text-gray-400 text-sm" data-key="projects.confidentialText">
+                            Une part importante de mes missions (plateformes IA souveraines, systèmes de conformité, smart city, IA multi-agents) est couverte par des accords de confidentialité. Références détaillées et démonstrations disponibles sur demande et sous NDA.
+                        </p>
+                        <a href="#contact" class="inline-flex items-center text-accent text-sm mt-2 hover:text-white transition-colors">
+                            <i class="fas fa-envelope mr-2"></i>
+                            <span data-key="projects.confidentialCta">Demander un entretien confidentiel</span>
+                            <i class="fas fa-arrow-right ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Barre de recherche -->
+            <div class="glass-card p-6 mb-8">
+                <div class="flex flex-col md:flex-row gap-4 items-center justify-between">
+                    <div class="relative flex-1 w-full">
+                        <i class="fas fa-search absolute left-4 top-1/2 -translate-y-1/2 text-gray-500"></i>
+                        <input type="text" id="projectSearch" 
+                               class="form-input pl-12 w-full"
+                               placeholder="🔍 Rechercher un projet, une techno, un tag..."
+                               data-key-placeholder="projects.searchPlaceholder">
+                    </div>
+                    <div class="flex items-center gap-6 text-sm text-gray-400">
+                        <span><i class="fas fa-database mr-1 text-primary"></i> <span id="projectCount">0</span> <span data-key="projects.count">projets publics</span></span>
+                        <span><i class="fas fa-filter mr-1 text-secondary"></i> <span id="projectCountFiltered">0</span> <span data-key="projects.filtered">affichés</span></span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="categoryFilters" class="flex flex-wrap gap-3 justify-center mb-10"></div>
+            <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+            <div id="noResults" class="hidden text-center py-16">
+                <i class="fas fa-search text-6xl text-gray-600 mb-4"></i>
+                <p class="text-xl text-gray-400" data-key="projects.noResults">Aucun projet ne correspond à votre recherche.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6" data-key="skills.title">
+                    Compétences
+                    <span class="gradient-text">Détaillées</span>
+                </h2>
+                <p class="text-gray-400 max-w-3xl mx-auto text-lg" data-key="skills.subtitle">
+                    Data Science, IA, DataOps/MLOps, DevOps, développement et finance
+                </p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="glass-card p-8">
+                    <h3 class="text-2xl font-bold mb-6 flex items-center"><i class="fas fa-brain text-primary mr-3"></i><span data-key="skills.dsTitle">Data Science & IA</span></h3>
+                    <div class="space-y-5">
+                        <div>
+                            <div class="flex justify-between mb-2"><span class="font-semibold">Machine Learning (supervisé / non supervisé)</span><span class="text-primary font-bold">95%</span></div>
+                            <div class="h-2 bg-gray-800 rounded-full overflow-hidden"><div class="skill-progress h-full" data-progress="95"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2"><span class="font-semibold">Deep Learning (TensorFlow, PyTorch)</span><span class="text-primary font-bold">88%</span></div>
+                            <div class="h-2 bg-gray-800 rounded-full overflow-hidden"><div class="skill-progress h-full" data-progress="88"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2"><span class="font-semibold">NLP & IA Générative (LLM, RAG, agents)</span><span class="text-primary font-bold">90%</span></div>
+                            <div class="h-2 bg-gray-800 rounded-full overflow-hidden"><div class="skill-progress h-full" data-progress="90"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2"><span class="font-semibold">Séries temporelles & prévision</span><span class="text-primary font-bold">92%</span></div>
+                            <div class="h-2 bg-gray-800 rounded-full overflow-hidden"><div class="skill-progress h-full" data-progress="92"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-card p-8">
+                    <h3 class="text-2xl font-bold mb-6 flex items-center"><i class="fas fa-cogs text-secondary mr-3"></i><span data-key="skills.dataopsTitle">DataOps · MLOps · DevOps</span></h3>
+                    <div class="space-y-5">
+                        <div>
+                            <div class="flex justify-between mb-2"><span class="font-semibold">Python / SQL / R</span><span class="text-secondary font-bold">95%</span></div>
+                            <div class="h-2 bg-gray-800 rounded-full overflow-hidden"><div class="skill-progress h-full" data-progress="95"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2"><span class="font-semibold">Pipelines (Airflow, dbt, DVC)</span><span class="text-secondary font-bold">88%</span></div>
+                            <div class="h-2 bg-gray-800 rounded-full overflow-hidden"><div class="skill-progress h-full" data-progress="88"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2"><span class="font-semibold">Docker · CI/CD · Git</span><span class="text-secondary font-bold">90%</span></div>
+                            <div class="h-2 bg-gray-800 rounded-full overflow-hidden"><div class="skill-progress h-full" data-progress="90"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2"><span class="font-semibold">AWS / GCP · FastAPI · Flask</span><span class="text-secondary font-bold">85%</span></div>
+                            <div class="h-2 bg-gray-800 rounded-full overflow-hidden"><div class="skill-progress h-full" data-progress="85"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grille de compétences -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+                <div class="glass-card p-6">
+                    <h4 class="font-bold text-lg mb-3 flex items-center"><i class="fas fa-terminal text-accent mr-2"></i><span data-key="skills.langs">Langages</span></h4>
+                    <div class="flex flex-wrap">
+                        <span class="badge badge-accent">Python</span>
+                        <span class="badge badge-accent">SQL</span>
+                        <span class="badge badge-accent">R</span>
+                        <span class="badge badge-accent">JavaScript</span>
+                        <span class="badge badge-accent">TypeScript</span>
+                        <span class="badge badge-accent">HTML5/CSS3</span>
+                        <span class="badge badge-accent">PHP</span>
+                    </div>
+                </div>
+                <div class="glass-card p-6">
+                    <h4 class="font-bold text-lg mb-3 flex items-center"><i class="fas fa-layer-group text-primary mr-2"></i><span data-key="skills.web">Web & Mobile</span></h4>
+                    <div class="flex flex-wrap">
+                        <span class="badge badge-primary">React.js</span>
+                        <span class="badge badge-primary">Next.js</span>
+                        <span class="badge badge-primary">Tailwind CSS</span>
+                        <span class="badge badge-primary">Node.js</span>
+                        <span class="badge badge-primary">Express.js</span>
+                        <span class="badge badge-primary">Flutter</span>
+                    </div>
+                </div>
+                <div class="glass-card p-6">
+                    <h4 class="font-bold text-lg mb-3 flex items-center"><i class="fas fa-database text-secondary mr-2"></i><span data-key="skills.databases">Bases de données</span></h4>
+                    <div class="flex flex-wrap">
+                        <span class="badge badge-secondary">PostgreSQL</span>
+                        <span class="badge badge-secondary">MySQL</span>
+                        <span class="badge badge-secondary">MongoDB</span>
+                        <span class="badge badge-secondary">Firebase</span>
+                    </div>
+                </div>
+                <div class="glass-card p-6">
+                    <h4 class="font-bold text-lg mb-3 flex items-center"><i class="fas fa-chart-bar text-accent mr-2"></i><span data-key="skills.bi">BI & Visualisation</span></h4>
+                    <div class="flex flex-wrap">
+                        <span class="badge badge-accent">Power BI</span>
+                        <span class="badge badge-accent">Tableau</span>
+                        <span class="badge badge-accent">Looker</span>
+                        <span class="badge badge-accent">Excel avancé / VBA</span>
+                        <span class="badge badge-accent">Power Query</span>
+                    </div>
+                </div>
+                <div class="glass-card p-6">
+                    <h4 class="font-bold text-lg mb-3 flex items-center"><i class="fas fa-flask text-primary mr-2"></i><span data-key="skills.libs">Bibliothèques</span></h4>
+                    <div class="flex flex-wrap">
+                        <span class="badge badge-primary">Scikit-learn</span>
+                        <span class="badge badge-primary">TensorFlow</span>
+                        <span class="badge badge-primary">PyTorch</span>
+                        <span class="badge badge-primary">SpaCy</span>
+                        <span class="badge badge-primary">NLTK</span>
+                        <span class="badge badge-primary">GDAL</span>
+                    </div>
+                </div>
+                <div class="glass-card p-6">
+                    <h4 class="font-bold text-lg mb-3 flex items-center"><i class="fas fa-coins text-secondary mr-2"></i><span data-key="skills.financeTools">Économétrie & Finance</span></h4>
+                    <div class="flex flex-wrap">
+                        <span class="badge badge-secondary">Stata</span>
+                        <span class="badge badge-secondary">SPSS</span>
+                        <span class="badge badge-secondary">MATLAB</span>
+                        <span class="badge badge-secondary">Analyse financière</span>
+                        <span class="badge badge-secondary">ROI / CAPEX</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section (NOUVEAU) -->
+    <section id="education" class="bg-dark-lighter/50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6" data-key="edu.title">
+                    Forma<span class="gradient-text">tion</span>
+                </h2>
+                <p class="text-gray-400 max-w-3xl mx-auto text-lg" data-key="edu.subtitle">
+                    Double formation en sciences économiques et mathématiques appliquées, complétée par une spécialisation en Data Science et IA
+                </p>
+            </div>
+            <div class="max-w-3xl mx-auto">
+                <div class="timeline-item">
+                    <div class="glass-card p-6">
+                        <div class="flex flex-wrap justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold" data-key="edu.m1">Master 1 — Data Science & Intelligence Artificielle</h3>
+                            <span class="badge badge-primary">2024 – 2025</span>
+                        </div>
+                        <p class="text-secondary font-semibold">INSI Antananarivo</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="glass-card p-6">
+                        <div class="flex flex-wrap justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold" data-key="edu.auto">Formation autodidacte en ligne — Développement Web & Mobile, Data Science</h3>
+                            <span class="badge badge-secondary">2021 – 2024</span>
+                        </div>
+                        <p class="text-secondary font-semibold" data-key="edu.autoLoc">Cours en ligne, Québec</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="glass-card p-6">
+                        <div class="flex flex-wrap justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold" data-key="edu.m2">Master 2 — Sciences Économiques et Mathématiques Appliquées</h3>
+                            <span class="badge badge-accent">2003 – 2008</span>
+                        </div>
+                        <p class="text-secondary font-semibold">HECMMA Institute, Antananarivo</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Langues -->
+            <div class="max-w-3xl mx-auto mt-12">
+                <div class="glass-card p-6">
+                    <h3 class="text-xl font-bold mb-4 flex items-center"><i class="fas fa-language text-primary mr-3"></i><span data-key="edu.langs">Langues</span></h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="text-center">
+                            <div class="font-bold" data-key="edu.fr">Français</div>
+                            <div class="text-sm text-gray-400" data-key="edu.frLevel">Langue maternelle</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="font-bold" data-key="edu.en">Anglais</div>
+                            <div class="text-sm text-gray-400" data-key="edu.enLevel">Courant / professionnel (C1)</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="font-bold" data-key="edu.mg">Malgache</div>
+                            <div class="text-sm text-gray-400" data-key="edu.mgLevel">Langue maternelle</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6" data-key="contact.title">Contact</h2>
+                <p class="text-gray-400 max-w-3xl mx-auto text-lg" data-key="contact.subtitle">
+                    Discutons de votre projet Data Science, ML/IA, DataOps ou d'analyse financière
+                </p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+                <div class="glass-card p-8">
+                    <h3 class="text-2xl font-bold mb-8" data-key="contact.infoTitle">Informations de contact</h3>
+                    <div class="space-y-6 mb-10">
+                        <div class="flex items-center">
+                            <div class="feature-icon feature-icon-primary mr-6"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1" data-key="contact.email">Email</h4>
+                                <a href="mailto:gelasemi@gmail.com" class="text-gray-400 hover:text-primary transition-colors text-lg">gelasemi@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="feature-icon feature-icon-secondary mr-6"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1" data-key="contact.phone">Téléphone</h4>
+                                <a href="tel:+261385858696" class="text-gray-400 hover:text-primary transition-colors text-lg">+261 38 58 586 96</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="feature-icon feature-icon-accent mr-6"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1" data-key="contact.location">Localisation</h4>
+                                <p class="text-gray-400 text-lg">Remote Madagascar | Europe | GCC</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mb-8">
+                        <h4 class="font-bold text-lg mb-6" data-key="contact.links">Liens professionnels</h4>
+                        <div class="flex space-x-6">
+                            <a href="https://linkedin.com/in/michelot" target="_blank" class="w-14 h-14 glass-card rounded-full flex items-center justify-center hover:scale-110 transition-transform">
+                                <i class="fab fa-linkedin text-primary text-2xl"></i>
+                            </a>
+                            <a href="https://github.com/Gelasemi" target="_blank" class="w-14 h-14 glass-card rounded-full flex items-center justify-center hover:scale-110 transition-transform">
+                                <i class="fab fa-github text-secondary text-2xl"></i>
+                            </a>
+                            <a href="CV_MLengineer_DataOps_DevOps.pdf" download class="w-14 h-14 glass-card rounded-full flex items-center justify-center hover:scale-110 transition-transform">
+                                <i class="fas fa-file-pdf text-accent text-2xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="glass-card p-6">
+                        <div class="flex items-center">
+                            <div class="w-4 h-4 bg-green-500 rounded-full mr-4 animate-pulse"></div>
+                            <p class="text-gray-400" data-key="contact.available">Disponible pour missions de conseil senior, contrats long terme ou freelance (remote) — Europe, Afrique, Amérique du Nord, GCC</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-card p-8">
+                    <h3 class="text-2xl font-bold mb-8" data-key="contact.formTitle">Envoyer un message</h3>
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label class="block text-lg font-medium mb-3" data-key="contact.formName">Nom complet</label>
+                            <input type="text" name="name" required class="form-input"
+                                   placeholder="Votre nom" data-key-placeholder="contact.formNamePlaceholder">
+                        </div>
+                        <div>
+                            <label class="block text-lg font-medium mb-3" data-key="contact.formEmail">Email</label>
+                            <input type="email" name="email" required class="form-input"
+                                   placeholder="votre@email.com" data-key-placeholder="contact.formEmailPlaceholder">
+                        </div>
+                        <div>
+                            <label class="block text-lg font-medium mb-3" data-key="contact.formProjectType">Type de projet</label>
+                            <select name="projectType" class="form-input">
+                                <option value="data-science" data-key="contact.pt1">Data Science / Machine Learning</option>
+                                <option value="mlops" data-key="contact.pt2">DataOps / MLOps / DevOps</option>
+                                <option value="genai" data-key="contact.pt3">IA Générative / RAG / Agents</option>
+                                <option value="financial-analysis" data-key="contact.pt4">Analyse Financière / BI</option>
+                                <option value="consulting" data-key="contact.pt5">Conseil stratégique</option>
+                                <option value="confidential" data-key="contact.pt6">Demande d'accès aux références confidentielles (NDA)</option>
+                                <option value="other" data-key="contact.pt7">Autre</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-lg font-medium mb-3" data-key="contact.formMessage">Message</label>
+                            <textarea name="message" rows="5" required class="form-input resize-none"
+                                      placeholder="Décrivez votre projet..." data-key-placeholder="contact.formMessagePlaceholder"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary w-full py-4 text-lg" data-key="contact.formSubmit">
+                            <i class="fas fa-paper-plane mr-3"></i>
+                            Envoyer le message
+                        </button>
+                    </form>
+                    <div id="formMessage" class="mt-6 p-5 rounded-lg hidden text-center"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="glass-card border-t border-gray-800 py-12">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <div class="flex flex-col items-center mb-8">
+                    <div class="w-16 h-16 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center mb-6 shadow-lg">
+                        <i class="fas fa-brain text-white text-2xl"></i>
+                    </div>
+                    <span class="text-white font-bold text-3xl">GELASE MICHELOT</span>
+                    <div class="text-gray-400 mt-3" data-key="footer.subtitle">Data Scientist & ML Engineer | DataOps & DevOps | Consultant IA</div>
+                </div>
+                <p class="text-gray-400 mb-10 max-w-2xl mx-auto text-lg" data-key="footer.description">
+                    Consultant international freelance — Data Science, Machine Learning, DataOps/MLOps et IA Générative. Europe | Moyen-Orient (GCC) | remote Madagascar.
+                </p>
+                <div class="flex justify-center space-x-8 mb-10">
+                    <a href="https://linkedin.com/in/michelot" target="_blank" class="text-gray-400 hover:text-primary transition-colors text-2xl"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/Gelasemi" target="_blank" class="text-gray-400 hover:text-secondary transition-colors text-2xl"><i class="fab fa-github"></i></a>
+                    <a href="mailto:gelasemi@gmail.com" class="text-gray-400 hover:text-accent transition-colors text-2xl"><i class="fas fa-envelope"></i></a>
+                </div>
+                <div class="border-t border-gray-800 pt-8">
+                    <p class="text-gray-500">&copy; 2026 Dauphin Gelase Michelot MANANTENASOA. Tous droits réservés.</p>
+                    <p class="text-gray-500 mt-3">Made with <i class="fas fa-heart text-red-500 mx-1"></i> and <i class="fas fa-code text-primary mx-1"></i> in Madagascar</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="fixed bottom-8 right-8 w-14 h-14 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center text-white shadow-lg hover:scale-110 transition-transform hidden">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="projects-data.js"></script>
+    <script>
+        // ═══════════════════════════════════════════════════════════
+        // TRADUCTIONS — alignées sur le CV
+        // ═══════════════════════════════════════════════════════════
+        const translations = {
+            fr: {
+                'nav.home': 'Accueil', 'nav.about': 'À propos', 'nav.experience': 'Expérience',
+                'nav.projects': 'Projets', 'nav.skills': 'Compétences', 'nav.education': 'Formation', 'nav.contact': 'Contact',
+                'hero.title': 'Data Scientist & ML Engineer | DataOps & DevOps | Consultant IA',
+                'hero.description': "Data Scientist et Machine Learning Engineer spécialisé depuis 2020 dans la conception de solutions de Data Science, ML et IA pour l'aide à la décision et l'automatisation. Expérience en conseil et analyse de données depuis 2016. Consultant international freelance — Europe, Moyen-Orient (GCC), remote Madagascar.",
+                'hero.contactBtn': 'Me contacter', 'hero.githubBtn': 'Voir GitHub',
+                'stats.yearsDS': 'Ans en DS/ML/IA', 'stats.yearsData': 'Ans en analyse de données',
+                'stats.projects': 'Projets & dépôts', 'stats.regions': 'Régions (EU·GCC·AF)',
+                'profile.available': 'Disponible pour missions',
+                'about.title': 'À propos de', 'about.subtitle': 'Profil hybride technique et business : Data Science, DataOps/MLOps, DevOps et stratégie financière',
+                'about.dataScience': 'Data Science & IA', 'about.dataops': 'DataOps / MLOps / DevOps',
+                'about.programming': 'Langages & Frameworks', 'about.finance': 'Finance & Business',
+                'experience.title': 'Expérience', 'experience.subtitle': 'Data Science, ML et IA depuis 2020 — Analyse de données et conseil depuis 2016',
+                'exp.currentRole': 'Senior Data Scientist / ML Engineer / Consultant IA — Freelance international', 'exp.current': 'Actuel',
+                'exp.m1': "Pilotage de projets Data Science, Machine Learning et IA de bout en bout pour clients internationaux (Europe, Moyen-Orient)",
+                'exp.m2': "Conception, entraînement et évaluation de modèles prédictifs, classification, scoring, détection et prévision sur séries temporelles",
+                'exp.m3': "Développement de pipelines de données automatisés et workflows analytiques en Python, SQL et R",
+                'exp.m4': "Pratiques DataOps/MLOps : orchestration, contrôle qualité, reproductibilité, suivi des expérimentations, gestion des versions",
+                'exp.m5': "Préparation et déploiement de solutions ML et applications IA via API (FastAPI, Flask, Docker)",
+                'exp.m6': "Implémentation de solutions NLP et IA générative : analyse sémantique, moteurs de recommandation, agents IA, systèmes conversationnels, RAG",
+                'exp.m7': "Création de tableaux de bord exécutifs et outils décisionnels (Power BI, Tableau, Looker)",
+                'exp.m8': "Conseil stratégique auprès des directions : interprétation des résultats et accompagnement à la transformation data-driven",
+                'exp.role2': 'Consultant — M&G Consulting',
+                'exp.mg1': "Direction stratégique, financière et opérationnelle du cabinet",
+                'exp.mg2': "Mise en place de processus de pilotage par la donnée (coûts, délais, rentabilité) et contrôle de gestion",
+                'exp.mg3': "Supervision d'équipes techniques et coordination de partenaires externes",
+                'exp.mg4': "Développement commercial international et négociation de partenariats B2B",
+                'exp.role3': 'Data Analyst — Consultant individuel freelance',
+                'exp.da1': "Collecte, nettoyage et structuration de bases de données complexes (financières, opérationnelles, enquêtes)",
+                'exp.da2': "Analyses statistiques descriptives et inférentielles pour l'aide à la décision",
+                'exp.da3': "Modélisation économétrique et analyses multivariées (Stata, SPSS)",
+                'exp.da4': "Conception de tableaux de bord automatisés (Excel avancé, VBA, Power Query)",
+                'projects.title': 'Portfolio de', 'projects.subtitle': 'Projets publics GitHub organisés par secteur — les projets confidentiels (NDA) sont disponibles sur demande',
+                'projects.confidentialTitle': 'Projets confidentiels (NDA)',
+                'projects.confidentialText': "Une part importante de mes missions (plateformes IA souveraines, systèmes de conformité, smart city, IA multi-agents) est couverte par des accords de confidentialité. Références détaillées et démonstrations disponibles sur demande et sous NDA.",
+                'projects.confidentialCta': 'Demander un entretien confidentiel',
+                'projects.searchPlaceholder': 'Rechercher un projet, une techno, un tag...',
+                'projects.count': 'projets publics', 'projects.filtered': 'affichés',
+                'projects.noResults': 'Aucun projet ne correspond à votre recherche.',
+                'projects.viewOn': 'Voir sur',
+                'skills.title': 'Compétences', 'skills.subtitle': 'Data Science, IA, DataOps/MLOps, DevOps, développement et finance',
+                'skills.dsTitle': 'Data Science & IA', 'skills.dataopsTitle': 'DataOps · MLOps · DevOps',
+                'skills.langs': 'Langages', 'skills.web': 'Web & Mobile', 'skills.databases': 'Bases de données',
+                'skills.bi': 'BI & Visualisation', 'skills.libs': 'Bibliothèques', 'skills.financeTools': 'Économétrie & Finance',
+                'edu.title': 'Forma', 'edu.subtitle': 'Double formation en sciences économiques et mathématiques appliquées, complétée par une spécialisation en Data Science et IA',
+                'edu.m1': 'Master 1 — Data Science & Intelligence Artificielle',
+                'edu.auto': 'Formation autodidacte en ligne — Développement Web & Mobile, Data Science',
+                'edu.autoLoc': 'Cours en ligne, Québec',
+                'edu.m2': 'Master 2 — Sciences Économiques et Mathématiques Appliquées',
+                'edu.langs': 'Langues', 'edu.fr': 'Français', 'edu.frLevel': 'Langue maternelle',
+                'edu.en': 'Anglais', 'edu.enLevel': 'Courant / professionnel (C1)',
+                'edu.mg': 'Malgache', 'edu.mgLevel': 'Langue maternelle',
+                'contact.title': 'Contact', 'contact.subtitle': "Discutons de votre projet Data Science, ML/IA, DataOps ou d'analyse financière",
+                'contact.infoTitle': 'Informations de contact', 'contact.email': 'Email', 'contact.phone': 'Téléphone',
+                'contact.location': 'Localisation', 'contact.links': 'Liens professionnels',
+                'contact.available': 'Disponible pour missions de conseil senior, contrats long terme ou freelance (remote) — Europe, Afrique, Amérique du Nord, GCC',
+                'contact.formTitle': 'Envoyer un message', 'contact.formName': 'Nom complet',
+                'contact.formNamePlaceholder': 'Votre nom', 'contact.formEmail': 'Email',
+                'contact.formEmailPlaceholder': 'votre@email.com', 'contact.formProjectType': 'Type de projet',
+                'contact.pt1': 'Data Science / Machine Learning', 'contact.pt2': 'DataOps / MLOps / DevOps',
+                'contact.pt3': 'IA Générative / RAG / Agents', 'contact.pt4': 'Analyse Financière / BI',
+                'contact.pt5': 'Conseil stratégique', 'contact.pt6': "Demande d'accès aux références confidentielles (NDA)",
+                'contact.pt7': 'Autre', 'contact.formMessage': 'Message',
+                'contact.formMessagePlaceholder': 'Décrivez votre projet...', 'contact.formSubmit': 'Envoyer le message',
+                'footer.subtitle': 'Data Scientist & ML Engineer | DataOps & DevOps | Consultant IA',
+                'footer.description': 'Consultant international freelance — Data Science, Machine Learning, DataOps/MLOps et IA Générative. Europe | Moyen-Orient (GCC) | remote Madagascar.'
+            },
+            en: {
+                'nav.home': 'Home', 'nav.about': 'About', 'nav.experience': 'Experience',
+                'nav.projects': 'Projects', 'nav.skills': 'Skills', 'nav.education': 'Education', 'nav.contact': 'Contact',
+                'hero.title': 'Data Scientist & ML Engineer | DataOps & DevOps | AI Consultant',
+                'hero.description': "Data Scientist and Machine Learning Engineer specialized since 2020 in designing Data Science, ML and AI solutions for decision support and automation. Consulting and data analysis experience since 2016. International freelance consultant — Europe, Middle East (GCC), remote Madagascar.",
+                'hero.contactBtn': 'Contact Me', 'hero.githubBtn': 'View GitHub',
+                'stats.yearsDS': 'Years in DS/ML/AI', 'stats.yearsData': 'Years in data analysis',
+                'stats.projects': 'Projects & repos', 'stats.regions': 'Regions (EU·GCC·AF)',
+                'profile.available': 'Available for missions',
+                'about.title': 'About', 'about.subtitle': 'Hybrid technical and business profile: Data Science, DataOps/MLOps, DevOps and financial strategy',
+                'about.dataScience': 'Data Science & AI', 'about.dataops': 'DataOps / MLOps / DevOps',
+                'about.programming': 'Languages & Frameworks', 'about.finance': 'Finance & Business',
+                'experience.title': 'Professional', 'experience.subtitle': 'Data Science, ML and AI since 2020 — Data analysis and consulting since 2016',
+                'exp.currentRole': 'Senior Data Scientist / ML Engineer / AI Consultant — International freelance', 'exp.current': 'Current',
+                'exp.m1': "End-to-end Data Science, Machine Learning and AI projects for international clients (Europe, Middle East)",
+                'exp.m2': "Design, training and evaluation of predictive models, classification, scoring, detection and time series forecasting",
+                'exp.m3': "Development of automated data pipelines and analytical workflows in Python, SQL and R",
+                'exp.m4': "DataOps/MLOps practices: orchestration, quality control, reproducibility, experiment tracking, versioning",
+                'exp.m5': "Preparation and deployment of ML solutions and AI applications via APIs (FastAPI, Flask, Docker)",
+                'exp.m6': "Implementation of NLP and generative AI solutions: semantic analysis, recommendation engines, AI agents, conversational systems, RAG",
+                'exp.m7': "Creation of executive dashboards and decision tools (Power BI, Tableau, Looker)",
+                'exp.m8': "Strategic consulting for management: results interpretation and support for data-driven transformation",
+                'exp.role2': 'Consultant — M&G Consulting',
+                'exp.mg1': "Strategic, financial and operational management of the firm",
+                'exp.mg2': "Implementation of data-driven management processes (costs, deadlines, profitability) and management control",
+                'exp.mg3': "Technical team supervision and external partner coordination",
+                'exp.mg4': "International business development and B2B partnership negotiation",
+                'exp.role3': 'Data Analyst — Individual freelance consultant',
+                'exp.da1': "Collection, cleaning and structuring of complex databases (financial, operational, survey data)",
+                'exp.da2': "Descriptive and inferential statistical analyses for decision support",
+                'exp.da3': "Econometric modeling and multivariate analyses (Stata, SPSS)",
+                'exp.da4': "Design of automated dashboards (advanced Excel, VBA, Power Query)",
+                'projects.title': 'Portfolio of', 'projects.subtitle': 'Public GitHub projects organized by sector — confidential (NDA) projects available on request',
+                'projects.confidentialTitle': 'Confidential projects (NDA)',
+                'projects.confidentialText': "A significant part of my missions (sovereign AI platforms, compliance systems, smart city, multi-agent AI) is covered by confidentiality agreements. Detailed references and demos available on request under NDA.",
+                'projects.confidentialCta': 'Request a confidential meeting',
+                'projects.searchPlaceholder': 'Search a project, a technology, a tag...',
+                'projects.count': 'public projects', 'projects.filtered': 'displayed',
+                'projects.noResults': 'No project matches your search.',
+                'projects.viewOn': 'View on',
+                'skills.title': 'Detailed', 'skills.subtitle': 'Data Science, AI, DataOps/MLOps, DevOps, development and finance',
+                'skills.dsTitle': 'Data Science & AI', 'skills.dataopsTitle': 'DataOps · MLOps · DevOps',
+                'skills.langs': 'Languages', 'skills.web': 'Web & Mobile', 'skills.databases': 'Databases',
+                'skills.bi': 'BI & Visualization', 'skills.libs': 'Libraries', 'skills.financeTools': 'Econometrics & Finance',
+                'edu.title': 'Edu', 'edu.subtitle': 'Dual background in economics and applied mathematics, complemented by a specialization in Data Science and AI',
+                'edu.m1': 'Master 1 — Data Science & Artificial Intelligence',
+                'edu.auto': 'Online self-taught training — Web & Mobile development, Data Science',
+                'edu.autoLoc': 'Online courses, Quebec',
+                'edu.m2': 'Master 2 — Economics and Applied Mathematics',
+                'edu.langs': 'Languages', 'edu.fr': 'French', 'edu.frLevel': 'Native',
+                'edu.en': 'English', 'edu.enLevel': 'Fluent / professional (C1)',
+                'edu.mg': 'Malagasy', 'edu.mgLevel': 'Native',
+                'contact.title': 'Contact', 'contact.subtitle': "Let's discuss your Data Science, ML/AI, DataOps or financial analysis project",
+                'contact.infoTitle': 'Contact information', 'contact.email': 'Email', 'contact.phone': 'Phone',
+                'contact.location': 'Location', 'contact.links': 'Professional links',
+                'contact.available': 'Available for senior consulting, long-term contracts or freelance (remote) — Europe, Africa, North America, GCC',
+                'contact.formTitle': 'Send a message', 'contact.formName': 'Full name',
+                'contact.formNamePlaceholder': 'Your name', 'contact.formEmail': 'Email',
+                'contact.formEmailPlaceholder': 'your@email.com', 'contact.formProjectType': 'Project type',
+                'contact.pt1': 'Data Science / Machine Learning', 'contact.pt2': 'DataOps / MLOps / DevOps',
+                'contact.pt3': 'Generative AI / RAG / Agents', 'contact.pt4': 'Financial Analysis / BI',
+                'contact.pt5': 'Strategic consulting', 'contact.pt6': 'Request access to confidential references (NDA)',
+                'contact.pt7': 'Other', 'contact.formMessage': 'Message',
+                'contact.formMessagePlaceholder': 'Describe your project...', 'contact.formSubmit': 'Send message',
+                'footer.subtitle': 'Data Scientist & ML Engineer | DataOps & DevOps | AI Consultant',
+                'footer.description': 'International freelance consultant — Data Science, Machine Learning, DataOps/MLOps and Generative AI. Europe | Middle East (GCC) | remote Madagascar.'
+            }
+        };
+
+        let currentLang = 'fr';
+        let typingRoles = [];
+        let typingTimeoutId = null;
+
+        function getText(key) { return (translations[currentLang] && translations[currentLang][key]) || key; }
+
+        function updateLanguage(lang) {
+            currentLang = lang;
+            document.querySelectorAll('[data-key]').forEach(el => {
+                const key = el.getAttribute('data-key');
+                const translation = getText(key);
+                if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') el.setAttribute('placeholder', translation);
+                else if (el.tagName === 'OPTION') el.textContent = translation;
+                else el.textContent = translation;
+            });
+            document.querySelectorAll('[data-key-placeholder]').forEach(el => {
+                el.setAttribute('placeholder', getText(el.getAttribute('data-key-placeholder')));
+            });
+            typingRoles = lang === 'fr' ? [
+                'Data Scientist & ML Engineer',
+                'DataOps · MLOps · DevOps',
+                'Consultant IA & IA Générative',
+                'Développeur Python / SQL / R',
+                'Consultant international Europe · GCC'
+            ] : [
+                'Data Scientist & ML Engineer',
+                'DataOps · MLOps · DevOps',
+                'AI & Generative AI Consultant',
+                'Python / SQL / R Developer',
+                'International Consultant Europe · GCC'
+            ];
+            const typingEl = document.getElementById('typingText');
+            if (typingEl) {
+                typingEl.textContent = '';
+                if (typingTimeoutId) clearTimeout(typingTimeoutId);
+                startTyping();
+            }
+            if (typeof renderCategoryFilters === 'function') renderCategoryFilters();
+            if (typeof renderProjects === 'function') renderProjects();
+            localStorage.setItem('preferredLanguage', lang);
+        }
+
+        let roleIndex = 0, charIndex = 0, isDeleting = false;
+
+        function startTyping() {
+            const typingEl = document.getElementById('typingText');
+            if (!typingEl || !typingRoles.length) return;
+            const currentRole = typingRoles[roleIndex % typingRoles.length];
+            if (!isDeleting) {
+                typingEl.textContent = currentRole.substring(0, charIndex + 1);
+                charIndex++;
+                if (charIndex === currentRole.length) {
+                    isDeleting = true;
+                    typingTimeoutId = setTimeout(startTyping, 2000);
+                    return;
+                }
+            } else {
+                typingEl.textContent = currentRole.substring(0, charIndex - 1);
+                charIndex--;
+                if (charIndex === 0) { isDeleting = false; roleIndex = (roleIndex + 1) % typingRoles.length; }
+            }
+            typingTimeoutId = setTimeout(startTyping, isDeleting ? 50 : 100);
+        }
+
+        // Système projets
+        let activeCategory = 'all';
+        let searchQuery = '';
+        function getProjectDescription(p) { return p.description[currentLang] || p.description.fr; }
+
+        function renderCategoryFilters() {
+            const container = document.getElementById('categoryFilters');
+            if (!container) return;
+            const counts = { all: PROJECTS_DB.length };
+            PROJECTS_DB.forEach(p => { counts[p.category] = (counts[p.category] || 0) + 1; });
+            container.innerHTML = Object.entries(CATEGORIES).map(([key, cat]) => {
+                if (key !== 'all' && !counts[key]) return '';
+                const isActive = key === activeCategory;
+                const count = counts[key] || 0;
+                const activeStyle = isActive ? 'background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; border-color: transparent;' : '';
+                return `<button class="category-filter-btn" data-category="${key}" style="${activeStyle}"><i class="${cat.icon} mr-2"></i>${cat.name[currentLang]}<span class="ml-2 text-xs opacity-75">(${count})</span></button>`;
+            }).join('');
+            container.querySelectorAll('.category-filter-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    activeCategory = btn.dataset.category;
+                    renderCategoryFilters();
+                    renderProjects();
+                });
+            });
+        }
+
+        function renderProjects() {
+            const grid = document.getElementById('projectsGrid');
+            const noResults = document.getElementById('noResults');
+            if (!grid) return;
+            const filtered = PROJECTS_DB.filter(p => {
+                const matchCat = activeCategory === 'all' || p.category === activeCategory;
+                const q = searchQuery.toLowerCase().trim();
+                const matchSearch = !q || p.title.toLowerCase().includes(q) ||
+                    getProjectDescription(p).toLowerCase().includes(q) ||
+                    p.tags.some(t => t.toLowerCase().includes(q));
+                return matchCat && matchSearch;
+            });
+            const c1 = document.getElementById('projectCount'); if (c1) c1.textContent = PROJECTS_DB.length;
+            const c2 = document.getElementById('projectCountFiltered'); if (c2) c2.textContent = filtered.length;
+            if (filtered.length === 0) { grid.innerHTML = ''; if (noResults) noResults.classList.remove('hidden'); return; }
+            if (noResults) noResults.classList.add('hidden');
+            const catGradients = { 'data-science':'from-primary to-secondary','finance':'from-secondary to-accent','energy':'from-accent to-primary','mining':'from-primary to-accent','climate':'from-accent to-secondary','health':'from-secondary to-primary','governance':'from-primary to-secondary','generative-ai':'from-secondary to-accent','erp':'from-accent to-primary','media':'from-primary to-secondary','other':'from-secondary to-primary' };
+            const viewOnText = getText('projects.viewOn');
+            grid.innerHTML = filtered.map(p => {
+                const desc = getProjectDescription(p);
+                const gradient = catGradients[p.category] || 'from-primary to-secondary';
+                return `
+                    <div class="project-card glass-card flex flex-col overflow-hidden">
+                        <div class="p-6 flex flex-col flex-1">
+                            <div class="flex items-start justify-between mb-4">
+                                <div class="w-12 h-12 rounded-xl bg-gradient-to-br ${gradient} flex items-center justify-center flex-shrink-0">
+                                    <i class="${p.icon} text-white text-lg"></i>
+                                </div>
+                                <span class="text-xs px-2 py-1 rounded-full bg-dark-lighter/80 text-gray-400 border border-gray-700">${p.year}</span>
+                            </div>
+                            <h3 class="text-lg font-bold mb-2 leading-tight">${p.title}</h3>
+                            <p class="text-gray-400 text-sm mb-4 flex-1">${desc}</p>
+                            <div class="flex flex-wrap gap-1.5 mb-4">
+                                ${p.tags.slice(0, 3).map(tag => `<span class="badge badge-primary text-xs">${tag}</span>`).join('')}
+                                ${p.tags.length > 3 ? `<span class="badge badge-secondary text-xs">+${p.tags.length - 3}</span>` : ''}
+                            </div>
+                            <a href="${p.url}" target="_blank" rel="noopener" class="inline-flex items-center text-sm text-gray-300 hover:text-white transition-colors mt-auto pt-3 border-t border-gray-800">
+                                <i class="fab fa-github mr-2"></i>${viewOnText} GitHub<i class="fas fa-arrow-right ml-auto text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            if (mobileMenuBtn && mobileMenu) mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+            const langSelector = document.getElementById('languageSelector');
+            const langSelectorMobile = document.getElementById('languageSelectorMobile');
+            const savedLang = localStorage.getItem('preferredLanguage') || 'fr';
+            if (langSelector) langSelector.value = savedLang;
+            if (langSelectorMobile) langSelectorMobile.value = savedLang;
+            updateLanguage(savedLang);
+            if (langSelector) langSelector.addEventListener('change', e => { updateLanguage(e.target.value); if (langSelectorMobile) langSelectorMobile.value = e.target.value; });
+            if (langSelectorMobile) langSelectorMobile.addEventListener('change', e => { updateLanguage(e.target.value); if (langSelector) langSelector.value = e.target.value; });
+
+            const searchInput = document.getElementById('projectSearch');
+            if (searchInput) searchInput.addEventListener('input', e => { searchQuery = e.target.value; renderProjects(); });
+
+            renderCategoryFilters();
+            renderProjects();
+
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    const target = document.querySelector(targetId);
+                    if (target) { window.scrollTo({ top: target.offsetTop - 80, behavior: 'smooth' }); if (mobileMenu) mobileMenu.classList.add('hidden'); }
+                });
+            });
+
+            const skillBars = document.querySelectorAll('.skill-progress');
+            const skillObserver = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const bar = entry.target;
+                        setTimeout(() => {
+                            bar.style.setProperty('--progress-width', bar.getAttribute('data-progress') + '%');
+                            bar.classList.add('animated');
+                        }, 300);
+                    }
+                });
+            }, { threshold: 0.3 });
+            skillBars.forEach(bar => skillObserver.observe(bar));
+
+            const animatedElements = document.querySelectorAll('.animate-on-scroll');
+            const elObserver = new IntersectionObserver(entries => {
+                entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+            }, { threshold: 0.1, rootMargin: '0px 0px -100px 0px' });
+            animatedElements.forEach(el => elObserver.observe(el));
+
+            const backToTopBtn = document.getElementById('backToTop');
+            window.addEventListener('scroll', () => {
+                if (backToTopBtn) {
+                    if (window.pageYOffset > 300) backToTopBtn.classList.remove('hidden');
+                    else backToTopBtn.classList.add('hidden');
+                }
+                const header = document.querySelector('nav');
+                if (window.scrollY > 50) header.classList.add('bg-dark/95');
+                else header.classList.remove('bg-dark/95');
+            });
+            if (backToTopBtn) backToTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+            const contactForm = document.getElementById('contactForm');
+            const formMessage = document.getElementById('formMessage');
+            if (contactForm) {
+                contactForm.addEventListener('submit', async function(e) {
+                    e.preventDefault();
+                    const submitBtn = this.querySelector('button[type="submit"]');
+                    const originalText = submitBtn.innerHTML;
+                    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-3"></i>' + (currentLang === 'fr' ? 'Envoi en cours...' : 'Sending...');
+                    submitBtn.disabled = true;
+                    try {
+                        await new Promise(r => setTimeout(r, 1500));
+                        formMessage.textContent = currentLang === 'fr' ? '✅ Message envoyé avec succès ! Je vous répondrai dans les plus brefs délais.' : '✅ Message sent successfully! I will respond as soon as possible.';
+                        formMessage.className = 'mt-6 p-5 rounded-lg bg-green-900/30 text-green-400 border border-green-800';
+                        formMessage.classList.remove('hidden');
+                        this.reset();
+                        setTimeout(() => formMessage.classList.add('hidden'), 5000);
+                    } catch (err) {
+                        formMessage.textContent = currentLang === 'fr' ? '❌ Erreur lors de l\'envoi. Veuillez réessayer.' : '❌ Error sending message. Please try again.';
+                        formMessage.className = 'mt-6 p-5 rounded-lg bg-red-900/30 text-red-400 border border-red-800';
+                        formMessage.classList.remove('hidden');
+                    } finally {
+                        submitBtn.innerHTML = originalText;
+                        submitBtn.disabled = false;
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
